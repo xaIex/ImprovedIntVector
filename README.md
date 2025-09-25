@@ -56,6 +56,8 @@ const IntVector& operator=(const IntVector& right) – Assignment operator, supp
 friend ostream& operator<<(ostream&, const IntVector&) – Outputs vector contents in [a,b,c] format
 
 ### ▶️ How to Compile and Run
+<img width="240" height="155" alt="image" src="https://github.com/user-attachments/assets/3e2e2378-a231-448b-adeb-1c7c40b8d3f0" />
+
 
 
 ## 💡 Key Learnings
